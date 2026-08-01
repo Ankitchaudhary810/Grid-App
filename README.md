@@ -1,4 +1,4 @@
-# Gridboard — Real-Time Shared Grid
+# Grid-App — Real-Time Shared Grid
 
 A shared grid where multiple users can claim blocks live, at the same time — similar in spirit to Reddit's r/place. Built as a backend + real-time systems exercise: the interesting problem isn't the UI, it's making sure two people clicking the same block at the same instant resolves cleanly and consistently for everyone watching.
 
