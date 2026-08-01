@@ -1,0 +1,27 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Block {
+  id         Int       @id
+  ownerId    String?
+  ownerName  String?
+  color      String?
+  capturedAt DateTime?
+
+  @@map("blocks")
+}
+
+model CaptureLog {
+  id         Int      @id @default(autoincrement())
+  blockId    Int
+  userId     String
+  color      String
+  capturedAt DateTime @default(now())
+
+  @@map("capture_logs")
+}
