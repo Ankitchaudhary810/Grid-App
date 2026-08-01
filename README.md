@@ -24,7 +24,7 @@ Working end-to-end: users can pick a display name, claim blocks, and see every o
 | Frontend | Next.js, TypeScript, Tailwind CSS |
 | Backend | Node.js, Express, TypeScript |
 | Real-time | Socket.io (WebSockets) |
-| Conflict resolution | Redis (`SET ... NX` — atomic claim check) |
+| Conflict resolution | Redis (`NX` — atomic claim check) |
 | Persistence | PostgreSQL via Prisma ORM |
 | Hosting | Vercel (frontend), Render (backend), Neon (Postgres), Upstash (Redis) |
 
